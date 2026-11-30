@@ -1,0 +1,16 @@
+
+fastapi
+uvicorn
+python-multipart
+google-genai
+pinecone
+python-dotenv
+requests
+pypdf
+beautifulsoup4
+Pillow
+groq
+motor>=3.3.0
+openai>=1.30.0
+pymongo[srv]
+python-docx
